@@ -1,4 +1,5 @@
 nums = input("Enter the nums separated by space: ")
+choice = input("Enter 1 for mean, 2 for median, 3 for mode, 4 for range: ")
 nums= list(map(float, nums.split()))
 nums = sorted(nums)
 print(nums)
@@ -42,7 +43,11 @@ def range(nums):
   range_num = max(nums) - min(nums)
   print("Range is:", range_num)
 
-mean(nums)
-median(nums)
-mode(nums)
-range(nums)
+if choice == "1":
+  mean(nums)
+elif choice == "2":
+  median(nums)
+elif choice == "3":
+  mode(nums)
+elif choice == "4":
+  range(nums)
